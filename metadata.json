@@ -1,0 +1,6 @@
+{
+  "name": "My Accounting Book",
+  "description": "Offline personal purchase accounting app for purchase bills, party ledgers, bill-wise payments, OCR bill scanning, reports, and local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
